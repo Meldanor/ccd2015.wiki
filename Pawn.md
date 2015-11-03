@@ -1,4 +1,5 @@
 Rule for the the pawn figure:
+-----------------------------
 
 Der Bauer darf sich nur von der heimatlichen Grundlinie weg bewegen. Ein Feld in gerader Richtung, wenn das Zielfeld frei ist, oder ein Feld diagonal, wenn eine gegnerische Figur geschlagen werden kann.
 
