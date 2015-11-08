@@ -1,4 +1,4 @@
-Rule for the the pawn figure:
+Rules for the the pawn figure:
 -----------------------------
 
 The Pawn may only move away from his home base line. He may move a flied straight if the target field is free or a fiel diagonally if an opponent's figure can be beaten on this field.
