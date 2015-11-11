@@ -11,8 +11,10 @@ Rook, Bishop, Knight, Queen, King, Bishop, Knight, Rook
 In front of them there are standing nine pawns in a line.
 
 A move orthogonally crossing the edge between two fields is considered as a straight move.
+[[http://www.dreierschach.de/pics/Diagonal.gif]]
 
 A move along the edge of two neighboring fields is considered a diagonal move. To do a diagonal move at least one of the fields alongside the edge has to be free.
+[[http://www.dreierschach.de/pics/Gerade.gif]]
 
 A figure may only move over free fields (except for the knight). If an opponent's figure is standing in it's way that figure is beaten and the moving figure gets to stand on the field formerly occupied by the opponent's figure.
 
