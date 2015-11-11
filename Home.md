@@ -4,6 +4,7 @@ Welcome to the ccd2015 wiki!
 A 3-Player chess game is developed here.
 
 The chessboard consists of hexagonal fields. It has three long edges with 8 fields each and three short edges with 6 fields each. Long and short edges alternate around the chessboard. Each long edge is a base line for a player.
+[[http://www.dreierschach.de/pics/Aufstellung.gif]]
 
 At the beginning the following figures are standing at the base line from left to right:
 Rook, Bishop, Knight, Queen, King, Bishop, Knight, Rook
